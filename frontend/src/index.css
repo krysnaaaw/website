@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Space+Grotesk:wght@500;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --font-head: "Space Grotesk", sans-serif;
+  --font-body: "IBM Plex Mono", ui-monospace, monospace;
+}
+html {
+  background: #060208;
+  scroll-behavior: smooth;
+}
+body {
+  color: #eceaf2;
+  font-family: var(--font-body);
+}

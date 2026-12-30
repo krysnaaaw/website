@@ -1,0 +1,47 @@
+import * as Si from "react-icons/si";
+import {
+  FaGithub,
+  FaLinkedin,
+  FaInstagram,
+  FaFileLines,
+  FaEnvelope,
+  FaMicrochip,
+} from "react-icons/fa6";
+export const socialIcon = {
+  GitHub: FaGithub,
+  LinkedIn: FaLinkedin,
+  Instagram: FaInstagram,
+  CV: FaFileLines,
+  Email: FaEnvelope,
+};
+const t = {
+  React: [Si.SiReact, "#61dafb"],
+  Vite: [Si.SiVite, "#a78bfa"],
+  HTML: [Si.SiHtml5, "#e34f26"],
+  CSS: [Si.SiCss3, "#2965f1"],
+  JavaScript: [Si.SiJavascript, "#f7df1e"],
+  "Tailwind CSS": [Si.SiTailwindcss, "#38bdf8"],
+  "Node.js": [Si.SiNodedotjs, "#6cc24a"],
+  "Express.js": [Si.SiExpress, "#ffffff"],
+  Python: [Si.SiPython, "#ffd343"],
+  Flask: [Si.SiFlask, "#ffffff"],
+  FastAPI: [Si.SiFastapi, "#05998b"],
+  MySQL: [Si.SiMysql, "#5da9d6"],
+  MariaDB: [Si.SiMariadb, "#c0765a"],
+  SQLite: [Si.SiSqlite, "#7cc4ff"],
+  NumPy: [Si.SiNumpy, "#4dabcf"],
+  Blynk: [FaMicrochip, "#23c48e"],
+  MQTT: [Si.SiMqtt, "#c084fc"],
+  ESP32: [Si.SiEspressif, "#e7352c"],
+  "Plotly Dash": [Si.SiPlotly, "#7b8cff"],
+  Streamlit: [Si.SiStreamlit, "#ff4b4b"],
+  Linux: [Si.SiLinux, "#fcc624"],
+  Docker: [Si.SiDocker, "#2496ed"],
+  Nginx: [Si.SiNginx, "#009639"],
+  Apache: [Si.SiApache, "#d22128"],
+  Cloudflare: [Si.SiCloudflare, "#f38020"],
+  Git: [Si.SiGit, "#f05032"],
+  GitHub: [Si.SiGithub, "#ffffff"],
+  "VS Code": [Si.SiVisualstudiocode, "#007acc"],
+};
+export const toolIcon = (n) => t[n];
