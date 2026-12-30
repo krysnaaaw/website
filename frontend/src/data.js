@@ -2,7 +2,7 @@ export const hero = {
   name: "Kresna Aji Wicaksono",
   role: "Student",
   tagline:
-    "Pelajar teknologi yang berfokus pada eksplorasi dan pengembangan solusi digital melalui pemrograman, sistem, dan teknologi informasi.",
+    "Pelajar yang berfokus pada eksplorasi dan pengembangan solusi digital melalui pemrograman, sistem, dan teknologi informasi.",
 };
 export const about = {
   text: [
